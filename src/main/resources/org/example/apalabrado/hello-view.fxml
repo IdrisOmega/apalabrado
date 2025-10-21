@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="602.0" prefWidth="1021.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.apalabrado.HelloController">
+
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+
+    <Pane prefHeight="551.0" prefWidth="981.0">
+
+
+        <Button layoutX="244.0" layoutY="255.0" onAction="#manejarLetra" text="A" />
+        <Button layoutX="289.0" layoutY="255.0" onAction="#manejarLetra" text="B" />
+        <Button layoutX="334.0" layoutY="255.0" onAction="#manejarLetra" text="C" />
+        <Button layoutX="380.0" layoutY="255.0" onAction="#manejarLetra" text="D" />
+        <Button layoutX="427.0" layoutY="255.0" onAction="#manejarLetra" text="E" />
+        <Button layoutX="472.0" layoutY="255.0" onAction="#manejarLetra" text="F" />
+        <Button layoutX="511.0" layoutY="255.0" onAction="#manejarLetra" text="G" />
+        <Button layoutX="555.0" layoutY="255.0" onAction="#manejarLetra" text="H" />
+        <Button layoutX="598.0" layoutY="255.0" onAction="#manejarLetra" text="I" />
+        <Button layoutX="634.0" layoutY="255.0" onAction="#manejarLetra" text="J" />
+        <Button layoutX="673.0" layoutY="255.0" onAction="#manejarLetra" text="K" />
+        <Button layoutX="714.0" layoutY="255.0" onAction="#manejarLetra" text="L" />
+        <Button layoutX="242.0" layoutY="303.0" onAction="#manejarLetra" text="M" />
+        <Button layoutX="288.0" layoutY="303.0" onAction="#manejarLetra" text="N" />
+        <Button layoutX="333.0" layoutY="303.0" onAction="#manejarLetra" text="Ñ" />
+        <Button layoutX="379.0" layoutY="303.0" onAction="#manejarLetra" text="O" />
+        <Button layoutX="427.0" layoutY="303.0" onAction="#manejarLetra" text="P" />
+        <Button layoutX="469.0" layoutY="303.0" onAction="#manejarLetra" text="Q" />
+        <Button layoutX="511.0" layoutY="303.0" onAction="#manejarLetra" text="R" />
+        <Button layoutX="556.0" layoutY="303.0" onAction="#manejarLetra" text="S" />
+        <Button layoutX="596.0" layoutY="303.0" onAction="#manejarLetra" text="T" />
+        <Button layoutX="632.0" layoutY="303.0" onAction="#manejarLetra" text="U" />
+        <Button layoutX="672.0" layoutY="303.0" onAction="#manejarLetra" text="V" />
+        <Button layoutX="711.0" layoutY="303.0" onAction="#manejarLetra" text="W" />
+        <Button layoutX="426.0" layoutY="345.0" onAction="#manejarLetra" text="X" />
+        <Button layoutX="471.0" layoutY="345.0" onAction="#manejarLetra" text="Y" />
+        <Button layoutX="512.0" layoutY="345.0" onAction="#manejarLetra" text="Z" />
+
+
+        <TextField fx:id="COMPLETA" layoutX="317.0" layoutY="437.0" prefHeight="25.0" prefWidth="242.0" />
+        <Button fx:id="ENVIAR" layoutX="572.0" layoutY="437.0" onAction="#enviarPalabra" text="Enviar" />
+
+        <Line endX="510.0" layoutX="465.0" layoutY="238.0" startX="-465.0" />
+        <Line endX="487.0" layoutX="494.0" layoutY="394.0" startX="-494.0" />
+
+        <Label layoutX="768.0" layoutY="14.0" text="Puntuación actual:" />
+        <Label fx:id="puntuación" layoutX="871.0" layoutY="14.0" text="0" />
+
+        <Label fx:id="DECUBRIR" layoutX="358.0" layoutY="85.0" prefHeight="123.0" prefWidth="368.0" text="------" textAlignment="RIGHT">
+            <font>
+                <Font size="70.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="325.0" layoutY="408.0" text="Escriba cuál cree que es la palabra correcta" />
+        <Label layoutX="25.0" layoutY="21.0" text="OPORTUNIDADES:" />
+        <Label fx:id="oportunidad" layoutX="130.0" layoutY="21.0" text="5" />
+      <Button id="Continuar" layoutX="894.0" layoutY="437.0" mnemonicParsing="false" text="continuar" />
+
+    </Pane>
+</VBox>

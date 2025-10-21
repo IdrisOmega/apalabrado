@@ -1,0 +1,9 @@
+
+“	java:S1174"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÖÆó¬8ûÎĞ´ 3J$96f7cd61-82af-4b17-8e0c-fbea04bd1c3a
+•	java:S116"SRename this field "DECUBRIR" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÎÓ¿8ÏÄŒ 3J$77b493a9-8fd2-416c-8ae2-75c1fdbb47db
+	java:S116"VRename this field "puntuaciÃ³n" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(Û‚±Üşÿÿÿÿ8ÏÄŒ 3J$2a93684d-5fec-4122-81ff-49ed2b35abbd
+š	java:S116"SRename this field "COMPLETA" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(óÉİÍúÿÿÿÿ8ÏÄŒ 3J$4d652ddc-dff4-48dc-9461-916e01ff08d1
+›	java:S116"TRename this field "Continuar" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(”ÆÙ°ıÿÿÿÿ8‹ĞĞ´ 3J$db339f19-c593-4fa3-b21b-896dcf2418b8
+˜	java:S116$"QRename this field "Oculto" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(º£¸Œıÿÿÿÿ8‹ĞĞ´ 3J$f5e0db6b-ce21-4a98-851b-120e5f83c52b
+q
+java:S21401")Use "java.util.Random.nextInt()" instead.(Ã«øÿÿÿÿ8‘ĞĞ´ 3J$75236838-4cda-44c3-a9b7-2cb694e72777
